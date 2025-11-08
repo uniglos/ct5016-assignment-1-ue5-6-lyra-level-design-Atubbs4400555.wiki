@@ -1,0 +1,1 @@
+So the amp didn't work properly after being packaged. hopefully it works next time, however, since i now have more time before anyone see's a concept for this thing, i think i will go back and add in the different floors. I did manage to get 1 person to look at my level and they said that the multiple floors idea was way cooler than what the first iteration looked like
