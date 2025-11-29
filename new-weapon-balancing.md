@@ -1,0 +1,5 @@
+The pistol will go from 6 bullets to 2. This is because i intended for the pistol to only be used in spawn, but people kept using it outside of that.
+the rifle will go from 60 bullets in reserves to 300. This is to allow players to keep fighting if they survive for a while.
+The shotgun will be given two shots in the magazine rather than 20, the spread of pellets will be reduced by 500%, and the time between firing will drop to 10ms. This is to encourage close range play and to give the shotgun some fighting power against the other 2 guns.
+
+This means that the time to kill with any of the weapons is now in the millisecond range and i think that that is a healthy decision to make because of the cramped nature of my map. I have also increased the dash range to make players harder to hit, thus, rewarding players for being good at their movement during a gun fight by allowing them to survive the initial barrage of the enemy. This is the reason that all of the guns sport low magazine sizes, as it means that players need to decide when they start firing in order to not get dodged.
